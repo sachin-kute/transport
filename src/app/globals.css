@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+/* ✅ Global Theme Tokens (change here anytime) */
+:root {
+  --bg: #f3f4f6;          /* page background */
+  --card: #ffffff;        /* card background */
+  --text: #0f172a;        /* main text */
+  --muted: #64748b;       /* muted text */
+  --primary: #2563eb;     /* primary button */
+  --primary-dark: #1d4ed8;
+  --danger: #dc2626;      /* danger button */
+  --nav: #0f172a;         /* header bg */
+  --border: #e5e7eb;      /* border */
+}
+
+/* ✅ Dark mode (optional) */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0a0a0a;
+    --card: #111827;
+    --text: #ededed;
+    --muted: #9ca3af;
+    --border: rgba(255, 255, 255, 0.12);
+    --nav: #0b1220;
+  }
+}
+
+/* ✅ Apply globally */
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* ✅ Utility helpers (optional) */
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+}
